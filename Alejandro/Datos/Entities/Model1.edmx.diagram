@@ -5,7 +5,7 @@
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
       <Diagram DiagramId="047b4e2ba7b041c1aee55c90b02e0212" Name="Diagram1">
-        <EntityTypeShape EntityType="InventarioDBModel.producto" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="InventarioDBModel.producto" Width="1.5" PointX="1.875" PointY="2.25" IsExpanded="true" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>
